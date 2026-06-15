@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Player Stats</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+    }
+    h1, h2 {
+      color: #333;
+    }
+    table {
+      width: 60%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+    table, th, td {
+      border: 1px solid #aaa;
+    }
+    th, td {
+      padding: 10px;
+      text-align: left;
+    }
+    th {
+      background-color: #f2f2f2;
+    }
+    .back-link {
+      margin-top: 20px;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+  <h1>Player Statistics</h1>
+  <h2>{{player_name}} (ID: {{player_id}})</h2>
+  <table border="1">
+    <tr>
+        <th>Player ID</th>
+        <td>{{player_id}}</td>
+    </tr>
+    <tr>
+        <th>Player Name</th>
+        <td>{{player_name}}</td>
+    </tr>
+    <tr>
+        <th>Total Games</th>
+        <td>{{total_games}}</td>
+    </tr>
+    <tr>
+        <th>Total Minutes</th>
+        <td>{{total_minutes}}</td>
+    </tr>
+    <tr>
+        <th>Total Points</th>
+        <td>{{total_points}}</td>
+    </tr>
+    <tr>
+        <th>Points Per Game</th>
+        <td>{{points_per_game}}</td>
+    </tr>
+    <tr>
+        <th>Total Rebounds</th>
+        <td>{{total_rebounds}}</td>
+    </tr>
+    <tr>
+        <th>Rebounds Per Game</th>
+        <td>{{rebounds_per_game}}</td>
+    </tr>
+    <tr>
+        <th>Total Assists</th>
+        <td>{{total_assists}}</td>
+    </tr>
+    <tr>
+        <th>Assists Per Game</th>
+        <td>{{assists_per_game}}</td>
+    </tr>
+    <tr>
+        <th>Total Steals</th>
+        <td>{{total_steals}}</td>
+    </tr>
+    <tr>
+        <th>Steals Per Game</th>
+        <td>{{steals_per_game}}</td>
+    </tr>
+    <tr>
+        <th>Total Blocks</th>
+        <td>{{total_blocks}}</td>
+    </tr>
+    <tr>
+        <th>Blocks Per Game</th>
+        <td>{{blocks_per_game}}</td>
+    </tr>
+    <tr>
+        <th>Total Field Goals</th>
+        <td>{{total_field_goals}}</td>
+    </tr>
+    <tr>
+        <th>Field Goals Attempted</th>
+        <td>{{total_field_goals_attempted}}</td>
+    </tr>
+    <tr>
+        <th>Field Goal Percentage</th>
+        <td>{{field_goal_percentage}}</td>
+    </tr>
+    <tr>
+        <th>Total 3-Point Goals</th>
+        <td>{{total_3_point_goals}}</td>
+    </tr>
+    <tr>
+        <th>3-Point Goals Attempted</th>
+        <td>{{total_3_point_goals_attempted}}</td>
+    </tr>
+    <tr>
+        <th>3-Point Percentage</th>
+        <td>{{three_point_percentage}}</td>
+    </tr>
+    <tr>
+        <th>Total Free Throws</th>
+        <td>{{total_free_throws}}</td>
+    </tr>
+    <tr>
+        <th>Free Throws Attempted</th>
+        <td>{{total_free_throws_attempted}}</td>
+    </tr>
+    <tr>
+        <th>Free Throw Percentage</th>
+        <td>{{free_throw_percentage}}</td>
+    </tr>
+    <tr>
+        <th>Total Plus-Minus</th>
+        <td>{{total_plus_minus}}</td>
+    </tr>
+    <tr>
+        <th>Plus-Minus Per Game</th>
+        <td>{{plus_minus_per_game}}</td>
+    </tr>
+  </table>
+  <a href="/" class="back-link">Back to Search</a>
+</body>
+</html>

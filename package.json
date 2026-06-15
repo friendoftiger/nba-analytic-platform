@@ -1,0 +1,14 @@
+{
+  "name": "big-data-architecture",
+  "version": "1.0.0",
+  "description": "Lambda Architecture demo for viewing NBA player statistics.",
+  "scripts": {
+    "start": "node app.js 3042"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "hbase": "^0.6.1",
+    "mustache": "^4.2.0"
+  }
+}
